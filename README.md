@@ -1,22 +1,7 @@
-### Hi there 👋
+### Hi, I'm Raimon 👋
 
-```javascript
-const raiesbo = {
-  languages: ["HTML", "CSS", "JS(ES6+)", "Python"],
-  tools:["React", "Express", "D3.js", "SASS"]
-}
-```
-<!--
-**raiesbo/raiesbo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer in Berlin, and an architect before that. Here I build things for myself: apps I use, CLI tools and whatever I'm curious about, mostly in Go and TypeScript.
 
-Here are some ideas to get you started:
+[![TypeScript, React, Next.js, Go, Google Cloud, Docker, Terraform](https://skillicons.dev/icons?i=ts,react,nextjs,go,gcp,docker,terraform&perline=7)](https://raiesbo.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[raiesbo.dev](https://raiesbo.dev) · [LinkedIn](https://www.linkedin.com/in/raiesbo/)
